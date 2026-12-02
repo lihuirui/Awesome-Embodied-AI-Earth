@@ -199,6 +199,7 @@
 - [zchoi/Awesome-Embodied-Robotics-and-Agent](https://github.com/zchoi/Awesome-Embodied-Robotics-and-Agent)
 - [ChanganVR/awesome-embodied-vision](https://github.com/ChanganVR/awesome-embodied-vision)
 - [haoranD/Awesome-Embodied-AI](https://github.com/haoranD/Awesome-Embodied-AI)
+- [fendouai/awesome-embodied-ai](https://github.com/fendouai/awesome-embodied-ai)
 - Sibling lists by same maintainer: [awesome-ai-earth-science](https://github.com/lihuirui/awesome-ai-earth-science), [awesome-world-models](https://github.com/lihuirui/awesome-world-models)
 
 ## Maintenance
