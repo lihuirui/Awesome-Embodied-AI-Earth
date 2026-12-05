@@ -4,7 +4,7 @@
 
 > 收录具身智能（Embodied AI）代表性工作，并**着重**地球科学 / 水文相关应用：水下与海洋机器人、建筑与基础设施机器人、灾害防治与应急、环境与水文监测。
 
-**Last updated:** 2026-12-02 (Asia/Shanghai)
+**Last updated:** 2026-12-05 (Asia/Shanghai)
 
 **Rules:** only verified links (arXiv / GitHub / publisher). Do **not** invent titles, IDs, or stars. Seed list in [`data/papers.json`](data/papers.json).
 
@@ -116,6 +116,8 @@
 - **Land-Water Co-Simulation of an Amphibious Quadruped Leg: Joint Loads, Speed Effects and Hydrodynamic Sensitivity** — Akash Kumar and Jagadeesh Kadiyam (2026) [[arXiv](https://arxiv.org/abs/2611.41707)] — _Same-leg Gazebo and Stonefish co-simulation of seabed and shoreline walking loads, including buoyancy, drag, and added mass._
 - **TEOD-Planner: Tracking-Error-Aware Whole-Body Planning for USVs in Narrow Waterways** — Tianren Liu et al. (2026) [[arXiv](https://arxiv.org/abs/2611.37054)] — _Deforms a USV's whole-body occupancy from predicted tracking error for collision-free planning in narrow waterways, with real obstacle-course runs._
 - **5th Workshop on Maritime Computer Vision (MaCVi): Challenge Overview** — Benjamin Kiefer et al. (2026) [[arXiv](https://arxiv.org/abs/2611.38779)] *(WACV 2027 workshop)* — _MaCVi 2027 tracks for 3D sonar diver detection, embedded underwater restoration and segmentation, and boat monocular visual odometry._
+- **A Residual-Stabilized Reduced-Order Newtonian FSI Framework for Underwater Tendon-Driven Continuum Robots** — Zhenye Luo et al. (2026) [[arXiv](https://arxiv.org/abs/2612.05400)] — _Reduced-order Newtonian fluid–structure model for underwater tendon-driven continuum robots, with lower water-tank velocity error than a buoyancy, drag, and added-mass baseline._
+- **A Simulation Framework for Evaluating Deep-Sea Nodule Collection Using Digital Asset Decoupling and Robot-Centric Streaming** — Shimin Yu et al. (2026) [[arXiv](https://arxiv.org/abs/2612.05073)] — _Robot-centric streaming simulation for deep-sea nodule collection that keeps global nodule state; MuJoCo collector results are comparable in magnitude to engineering references._
 
 ### Construction & Infrastructure / 建筑与基础设施
 
@@ -133,6 +135,8 @@
 - **Reading the Room: Scale-ambiguous Semantic Registration of Sparse VSLAM Maps to Floor Plans in Partially Built Environments** — Bjorn Stragier et al. (2026) [[arXiv](https://arxiv.org/abs/2610.29647)] — _Registers scale-ambiguous VSLAM maps to 2D floor plans in partially built sites, for robotic construction tasks such as progress tracking._
 - **Multi-Agent Coordination Through Stigmergy for Canal Network Formation on Real Terrain** — Jordan Kennedy et al. (2026) [[arXiv](https://arxiv.org/abs/2611.32966)] — _Beaver-inspired stigmergic coordination of terrain-modifying robot swarms for canal-network construction on real landscapes._
 - **Subterra: An Open-Source Validated Benchmark for GNSS-Denied Tunnel Navigation** — Abhishek Seetharamu et al. (2026) [[arXiv](https://arxiv.org/abs/2611.38817)] — _MuJoCo/Gymnasium tunnel benchmark reconstructed from real LiDAR, with a Unitree B2 quadruped for GNSS-denied infrastructure navigation._
+- **Action from a Reference Image** — Yuhan Qi et al. (2026) [[arXiv](https://arxiv.org/abs/2612.03827)] — _Reference-image world-action model (RefWAM) for language-underspecified tasks such as excavation, with the JouleClaw dataset of five construction operations (38,232 trajectories)._
+- **A Scoping Review of State-of-the-Art Industrial Use Cases, Hardware Platforms, and Reproducibility of Quadruped Robots** — Panna Zsoldos et al. (2026) [[arXiv](https://arxiv.org/abs/2612.05736)] [[DOI](https://doi.org/10.1109/SISY71351.2026.11738471)] *(IEEE SISY 2026)* — _PRISMA-ScR review of 88 industrial quadruped studies; leading domains include energy, general industry, construction and AEC, and mining, with inspection and exploration as the main tasks._
 
 ### Disaster Prevention & Response / 灾害防治与应急
 
@@ -161,6 +165,8 @@
 - **RESCUE Jumper: A Centimeter-Scale Rolling and Jumping Robot for Search and Rescue** — Kiran Marques et al. (2026) [[arXiv](https://arxiv.org/abs/2611.23531)] [[Code](https://github.com/kmarques-24/Jumper_Materials)] — _125 g centimeter-scale robot that rolls and jumps, reusing its wheel actuators to clear steps and gaps in confined search-and-rescue spaces._
 - **Event-Based Person Detection for Maritime UAV Search** — Zijie Ning et al. (2026) [[arXiv](https://arxiv.org/abs/2611.23088)] — _Event-camera person detection for maritime UAV search, more robust to exposure blur than frame detectors, with onboard timing on a Jetson Orin Nano._
 - **Query-Composition Sensitivity of Open-Vocabulary Detectors in Under-Canopy Search and Rescue** — Deokyun Kim et al. (2026) [[arXiv](https://arxiv.org/abs/2611.40643)] [[Code](https://github.com/DeokyunKim/OVD-forest-search)] — _How text-query wording changes open-vocabulary detection of people and belongings for micro-aerial-vehicle under-canopy search and rescue, with the ForestBelongings benchmark._
+- **Posterior Structure-Guided Receding-Horizon Planning for Wildland Fire Monitoring** — Fangrui Guo et al. (2026) [[arXiv](https://arxiv.org/abs/2612.02856)] — _Receding-horizon motion planner for wildland-fire monitoring that uses posterior covariance structure instead of ensemble rollouts, evaluated in closed-loop wildfire simulations._
+- **DisasterWorld: A Benchmark for Survivor Search in Immediate Post-Disaster Response** — Krrish Jain et al. (2026) [[arXiv](https://arxiv.org/abs/2612.06219)] [[Project](https://disasterworld.github.io/)] — _Multi-robot survivor-search benchmark with 120 physics-settled urban and suburban scenes across hurricane, tornado, fire, and earthquake damage._
 
 ### Environmental & Hydrological Monitoring / 环境与水文监测
 
@@ -176,6 +182,8 @@
 - **In Situ Monitoring and Predictive Modeling of Harmful Algal Blooms with Autonomous Surface Vehicles** — Nenyi Kweku Nkensen Dadson et al. (2026) [[arXiv](https://arxiv.org/abs/2611.18501)] — _BlueBoat ASV field system for in-situ water-quality / harmful algal bloom monitoring with a depth-controlled sonde, side-scan sonar, and event-camera payloads (Lake Pontchartrain)._
 - **Better Calibrated, Better Planned: Uncertainty-Aware Multi-ASV Informative Path Planning for Oil Spill Monitoring** — Alejandro Casado-Pérez et al. (2026) [[arXiv](https://arxiv.org/abs/2611.21783)] — _Uncertainty-calibrated informative path planning for multi-ASV oil-spill monitoring under time and energy limits._
 - **Worth Another Look: Constrained World-Model Planning for Visual Inspection** — Ziyue Kang et al. (2026) [[arXiv](https://arxiv.org/abs/2611.24187)] — _Constrained world-model planning that budgets detector queries, crops, and enhancements for visual inspection under tight compute limits._
+- **FERN: Fourier Evidential Regression Network for Robotic Information Gathering** — Sourav Raxit and Abdullah Al Redwan Newaz (2026) [[arXiv](https://arxiv.org/abs/2612.04879)] [[Project](https://fern-rig.github.io/)] — _Evidential uncertainty model for robotic information gathering; field tests guide an autonomous aerial vehicle collecting imagery over a coastal marshland._
+- **STAR: Sensing Transport Across Regions for Robotic Gas Source Localization** — Mengsheng Wang et al. (2026) [[arXiv](https://arxiv.org/abs/2612.05331)] — _Multi-robot gas-source localization from concentration and wind transport across region boundaries, with onboard CO2 experiments._
 
 ## Datasets / 数据集
 

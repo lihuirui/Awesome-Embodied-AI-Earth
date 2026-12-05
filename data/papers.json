@@ -1123,5 +1123,101 @@
       "search-and-rescue"
     ],
     "code": "https://github.com/DeokyunKim/OVD-forest-search"
+  },
+  {
+    "id": "2612.04879",
+    "title": "FERN: Fourier Evidential Regression Network for Robotic Information Gathering",
+    "year": "2026",
+    "authors": "Sourav Raxit and Abdullah Al Redwan Newaz",
+    "url": "https://arxiv.org/abs/2612.04879",
+    "tags": [
+      "environmental-monitoring",
+      "uav",
+      "hydro"
+    ],
+    "code": ""
+  },
+  {
+    "id": "2612.05331",
+    "title": "STAR: Sensing Transport Across Regions for Robotic Gas Source Localization",
+    "year": "2026",
+    "authors": "Mengsheng Wang et al.",
+    "url": "https://arxiv.org/abs/2612.05331",
+    "tags": [
+      "environmental-monitoring",
+      "multi-robot"
+    ],
+    "code": ""
+  },
+  {
+    "id": "2612.05400",
+    "title": "A Residual-Stabilized Reduced-Order Newtonian FSI Framework for Underwater Tendon-Driven Continuum Robots",
+    "year": "2026",
+    "authors": "Zhenye Luo et al.",
+    "url": "https://arxiv.org/abs/2612.05400",
+    "tags": [
+      "underwater"
+    ],
+    "code": ""
+  },
+  {
+    "id": "2612.05073",
+    "title": "A Simulation Framework for Evaluating Deep-Sea Nodule Collection Using Digital Asset Decoupling and Robot-Centric Streaming",
+    "year": "2026",
+    "authors": "Shimin Yu et al.",
+    "url": "https://arxiv.org/abs/2612.05073",
+    "tags": [
+      "underwater",
+      "sim"
+    ],
+    "code": ""
+  },
+  {
+    "id": "2612.02856",
+    "title": "Posterior Structure-Guided Receding-Horizon Planning for Wildland Fire Monitoring",
+    "year": "2026",
+    "authors": "Fangrui Guo et al.",
+    "url": "https://arxiv.org/abs/2612.02856",
+    "tags": [
+      "disaster",
+      "planning"
+    ],
+    "code": ""
+  },
+  {
+    "id": "2612.06219",
+    "title": "DisasterWorld: A Benchmark for Survivor Search in Immediate Post-Disaster Response",
+    "year": "2026",
+    "authors": "Krrish Jain et al.",
+    "url": "https://arxiv.org/abs/2612.06219",
+    "tags": [
+      "disaster",
+      "benchmark"
+    ],
+    "code": ""
+  },
+  {
+    "id": "2612.03827",
+    "title": "Action from a Reference Image",
+    "year": "2026",
+    "authors": "Yuhan Qi et al.",
+    "url": "https://arxiv.org/abs/2612.03827",
+    "tags": [
+      "construction"
+    ],
+    "code": ""
+  },
+  {
+    "id": "2612.05736",
+    "title": "A Scoping Review of State-of-the-Art Industrial Use Cases, Hardware Platforms, and Reproducibility of Quadruped Robots",
+    "year": "2026",
+    "authors": "Panna Zsoldos et al.",
+    "url": "https://arxiv.org/abs/2612.05736",
+    "tags": [
+      "construction",
+      "survey",
+      "infrastructure"
+    ],
+    "code": ""
   }
 ]
