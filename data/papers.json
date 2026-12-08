@@ -1219,5 +1219,67 @@
       "infrastructure"
     ],
     "code": ""
+  },
+  {
+    "id": "2612.07807",
+    "title": "Dynamic Ergodic Sampling for Reconstructing Pollutant Plumes in Unknown Marine Currents",
+    "year": "2026",
+    "authors": "Farhad Ibrahimzade et al.",
+    "url": "https://arxiv.org/abs/2612.07807",
+    "tags": [
+      "environmental-monitoring",
+      "hydro",
+      "marine",
+      "underwater"
+    ],
+    "code": ""
+  },
+  {
+    "id": "2612.09076",
+    "title": "PowerVLA: A Progress-Guided and Execution-Aware Vision-Language-Action Framework for Power Distribution Operations",
+    "year": "2026",
+    "authors": "Guowei Wang et al.",
+    "url": "https://arxiv.org/abs/2612.09076",
+    "tags": [
+      "infrastructure",
+      "vla"
+    ],
+    "code": ""
+  },
+  {
+    "id": "2612.09232",
+    "title": "Swim-out-of-Sim: Precise and Robust Underwater Manipulation with Sim-to-Real Controller",
+    "year": "2026",
+    "authors": "Juhyun Jung et al.",
+    "url": "https://arxiv.org/abs/2612.09232",
+    "tags": [
+      "underwater",
+      "manipulation"
+    ],
+    "code": ""
+  },
+  {
+    "id": "2612.09080",
+    "title": "FlowSeek: Flowing with Meta-Context for Landmark-Guided Active Search in Distributionally Shifted Underwater Environments",
+    "year": "2026",
+    "authors": "Xinyu Wang et al.",
+    "url": "https://arxiv.org/abs/2612.09080",
+    "tags": [
+      "underwater",
+      "navigation"
+    ],
+    "code": ""
+  },
+  {
+    "id": "2612.06509",
+    "title": "OmniSVIn: Omnidirectional Underwater Visual-Inertial SLAM",
+    "year": "2026",
+    "authors": "Jinyuan Guo and Ioannis Rekleitis",
+    "url": "https://arxiv.org/abs/2612.06509",
+    "tags": [
+      "underwater",
+      "perception"
+    ],
+    "code": ""
   }
 ]

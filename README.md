@@ -4,7 +4,7 @@
 
 > 收录具身智能（Embodied AI）代表性工作，并**着重**地球科学 / 水文相关应用：水下与海洋机器人、建筑与基础设施机器人、灾害防治与应急、环境与水文监测。
 
-**Last updated:** 2026-12-05 (Asia/Shanghai)
+**Last updated:** 2026-12-08 (Asia/Shanghai)
 
 **Rules:** only verified links (arXiv / GitHub / publisher). Do **not** invent titles, IDs, or stars. Seed list in [`data/papers.json`](data/papers.json).
 
@@ -118,6 +118,9 @@
 - **5th Workshop on Maritime Computer Vision (MaCVi): Challenge Overview** — Benjamin Kiefer et al. (2026) [[arXiv](https://arxiv.org/abs/2611.38779)] *(WACV 2027 workshop)* — _MaCVi 2027 tracks for 3D sonar diver detection, embedded underwater restoration and segmentation, and boat monocular visual odometry._
 - **A Residual-Stabilized Reduced-Order Newtonian FSI Framework for Underwater Tendon-Driven Continuum Robots** — Zhenye Luo et al. (2026) [[arXiv](https://arxiv.org/abs/2612.05400)] — _Reduced-order Newtonian fluid–structure model for underwater tendon-driven continuum robots, with lower water-tank velocity error than a buoyancy, drag, and added-mass baseline._
 - **A Simulation Framework for Evaluating Deep-Sea Nodule Collection Using Digital Asset Decoupling and Robot-Centric Streaming** — Shimin Yu et al. (2026) [[arXiv](https://arxiv.org/abs/2612.05073)] — _Robot-centric streaming simulation for deep-sea nodule collection that keeps global nodule state; MuJoCo collector results are comparable in magnitude to engineering references._
+- **Swim-out-of-Sim: Precise and Robust Underwater Manipulation with Sim-to-Real Controller** — Juhyun Jung et al. (2026) [[arXiv](https://arxiv.org/abs/2612.09232)] — _Land-only UMI policy plus a simulation-trained RL tracker with a CFD-fitted drag surrogate; preliminary 3 mm peg-in-hole trials on a real ROV, with no in-water training data._
+- **FlowSeek: Flowing with Meta-Context for Landmark-Guided Active Search in Distributionally Shifted Underwater Environments** — Xinyu Wang et al. (2026) [[arXiv](https://arxiv.org/abs/2612.09080)] — _Landmark-guided active search for underwater robots under distribution shift, combining diffusion landmark scores with a conditional rectified-flow navigator._
+- **OmniSVIn: Omnidirectional Underwater Visual-Inertial SLAM** — Jinyuan Guo and Ioannis Rekleitis (2026) [[arXiv](https://arxiv.org/abs/2612.06509)] [[Project](https://omnisvin.github.io/)] — _Omnidirectional underwater VI-SLAM from a dual-opposing-fisheye camera, evaluated on the OmniAqua cave and shipwreck sequences._
 
 ### Construction & Infrastructure / 建筑与基础设施
 
@@ -137,6 +140,7 @@
 - **Subterra: An Open-Source Validated Benchmark for GNSS-Denied Tunnel Navigation** — Abhishek Seetharamu et al. (2026) [[arXiv](https://arxiv.org/abs/2611.38817)] — _MuJoCo/Gymnasium tunnel benchmark reconstructed from real LiDAR, with a Unitree B2 quadruped for GNSS-denied infrastructure navigation._
 - **Action from a Reference Image** — Yuhan Qi et al. (2026) [[arXiv](https://arxiv.org/abs/2612.03827)] — _Reference-image world-action model (RefWAM) for language-underspecified tasks such as excavation, with the JouleClaw dataset of five construction operations (38,232 trajectories)._
 - **A Scoping Review of State-of-the-Art Industrial Use Cases, Hardware Platforms, and Reproducibility of Quadruped Robots** — Panna Zsoldos et al. (2026) [[arXiv](https://arxiv.org/abs/2612.05736)] [[DOI](https://doi.org/10.1109/SISY71351.2026.11738471)] *(IEEE SISY 2026)* — _PRISMA-ScR review of 88 industrial quadruped studies; leading domains include energy, general industry, construction and AEC, and mining, with inspection and exploration as the main tasks._
+- **PowerVLA: A Progress-Guided and Execution-Aware Vision-Language-Action Framework for Power Distribution Operations** — Guowei Wang et al. (2026) [[arXiv](https://arxiv.org/abs/2612.09076)] — _Dexterous VLA for live power-distribution work on wheeled and bipedal humanoids; progress signals monitor execution and relabel trajectories for offline policy optimization._
 
 ### Disaster Prevention & Response / 灾害防治与应急
 
@@ -184,6 +188,7 @@
 - **Worth Another Look: Constrained World-Model Planning for Visual Inspection** — Ziyue Kang et al. (2026) [[arXiv](https://arxiv.org/abs/2611.24187)] — _Constrained world-model planning that budgets detector queries, crops, and enhancements for visual inspection under tight compute limits._
 - **FERN: Fourier Evidential Regression Network for Robotic Information Gathering** — Sourav Raxit and Abdullah Al Redwan Newaz (2026) [[arXiv](https://arxiv.org/abs/2612.04879)] [[Project](https://fern-rig.github.io/)] — _Evidential uncertainty model for robotic information gathering; field tests guide an autonomous aerial vehicle collecting imagery over a coastal marshland._
 - **STAR: Sensing Transport Across Regions for Robotic Gas Source Localization** — Mengsheng Wang et al. (2026) [[arXiv](https://arxiv.org/abs/2612.05331)] — _Multi-robot gas-source localization from concentration and wind transport across region boundaries, with onboard CO2 experiments._
+- **Dynamic Ergodic Sampling for Reconstructing Pollutant Plumes in Unknown Marine Currents** — Farhad Ibrahimzade et al. (2026) [[arXiv](https://arxiv.org/abs/2612.07807)] — _An underwater robot measures local current and pollutant concentration; a dynamic ergodic controller reconstructs the plume now and 30 minutes ahead in unknown coastal currents._
 
 ## Datasets / 数据集
 
@@ -219,3 +224,4 @@
 - Refresh 2026-11-14: added 6 verified arXiv entries (multi-AUV LLM planning, construction-site VSLAM-to-floor-plan registration, multi-drone SAR, RoboCup rescue standard platform, collapse-reactive retreat, disaster vision-language dataset).
 - Refresh 2026-11-17: added 3 verified arXiv entries (water–land transition SLAM dataset M-CROSS, rescue-drone VLM triage RescueVLM, ASV in-situ harmful algal bloom / water-quality monitoring).
 - Refresh 2026-11-23: added 10 verified arXiv entries (underwater VLA NereidVLA, sonar SLAM BRINA, multi-AUV persistent monitoring, DVL-constrained AUV localization, differentiable hydrodynamics MPC, TRIDENT underwater perception, ASV simulator ASTRA, multi-ASV oil-spill monitoring, multi-robot SAR LiDAR registration, emergency-response UAV navigation).
+- Refresh 2026-12-08: added 5 verified arXiv entries (underwater pollutant-plume sampling, power-distribution VLA, underwater sim-to-real manipulation, underwater active search, omnidirectional underwater VI-SLAM).
