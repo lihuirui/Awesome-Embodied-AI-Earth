@@ -4,7 +4,7 @@
 
 > 收录具身智能（Embodied AI）代表性工作，并**着重**地球科学 / 水文相关应用：水下与海洋机器人、建筑与基础设施机器人、灾害防治与应急、环境与水文监测。
 
-**Last updated:** 2026-12-08 (Asia/Shanghai)
+**Last updated:** 2026-12-11 (Asia/Shanghai)
 
 **Rules:** only verified links (arXiv / GitHub / publisher). Do **not** invent titles, IDs, or stars. Seed list in [`data/papers.json`](data/papers.json).
 
@@ -73,6 +73,7 @@
 - **Swim2Real: Vision-Language Models for Simulator Calibration of a Soft Robotic Fish** — Kevin Qiu et al. (2026) [[arXiv](https://arxiv.org/abs/2603.20827)] [[Code](https://github.com/kevinxqiu/swim2real)] [[Project](https://swim2real.github.io)] [[DOI](https://doi.org/10.1109/LRA.2026.3752343)] *(IEEE RA-L 2026)* — _Uses a VLM to calibrate a soft-aquatic-robot simulator from limited pool recordings._
 - **SPARC: RoboCup Standard Platform for Autonomous Rescue Competition with Initial Datasets, Software, and Simulation Environments** — Yuezhong Wang et al. (2026) [[arXiv](https://arxiv.org/abs/2611.15443)] *(IEEE SSRR 2026)* — _RoboCup Rescue standard platform (Unitree A2-W) with initial datasets, software, and simulation for autonomous rescue / embodied AI._
 - **ASTRA: ASV Simulator for Transferable Realistic Autonomy** — Tsimafei Lazouski et al. (2026) [[arXiv](https://arxiv.org/abs/2611.21789)] [[Code](https://github.com/UMich-CURLY/ASTRA)] — _Open-source Isaac Sim + ROS 2 ASV simulator with Fossen-style dynamics, waves, and a BlueBoat sensor stack for sim-to-real marine autonomy._
+- **OceanSim: A GPU-Accelerated Underwater Robot Perception Simulation Framework** — Jingyu Song et al. (2025) [[arXiv](https://arxiv.org/abs/2503.01074)] [[Code](https://github.com/umfieldrobotics/OceanSim)] *(IROS 2025)* — _GPU-accelerated underwater robot perception simulator._
 
 ## Earth & Hydrology Applications / 地球与水文科学应用
 
@@ -121,6 +122,10 @@
 - **Swim-out-of-Sim: Precise and Robust Underwater Manipulation with Sim-to-Real Controller** — Juhyun Jung et al. (2026) [[arXiv](https://arxiv.org/abs/2612.09232)] — _Land-only UMI policy plus a simulation-trained RL tracker with a CFD-fitted drag surrogate; preliminary 3 mm peg-in-hole trials on a real ROV, with no in-water training data._
 - **FlowSeek: Flowing with Meta-Context for Landmark-Guided Active Search in Distributionally Shifted Underwater Environments** — Xinyu Wang et al. (2026) [[arXiv](https://arxiv.org/abs/2612.09080)] — _Landmark-guided active search for underwater robots under distribution shift, combining diffusion landmark scores with a conditional rectified-flow navigator._
 - **OmniSVIn: Omnidirectional Underwater Visual-Inertial SLAM** — Jinyuan Guo and Ioannis Rekleitis (2026) [[arXiv](https://arxiv.org/abs/2612.06509)] [[Project](https://omnisvin.github.io/)] — _Omnidirectional underwater VI-SLAM from a dual-opposing-fisheye camera, evaluated on the OmniAqua cave and shipwreck sequences._
+- **ROLLER: Unlocking 3D SLAM for Underwater Robots with a Rotating Forward Looking Sonar** — Simon Archieri et al. (2026) [[arXiv](https://arxiv.org/abs/2612.10819)] [[DOI](https://doi.org/10.1109/TRO.2026.3760662)] *(IEEE T-RO)* — _3D SLAM from a forward-looking sonar using controlled roll sweeps to recover scatterer elevation, with pose-graph drift correction._
+- **SURA: A Modular and Reconfigurable Architecture for Heterogeneous Surface and Underwater Robotic Systems** — Salvador Lopez-Barajas et al. (2026) [[arXiv](https://arxiv.org/abs/2612.11216)] [[Docs](https://sura-framework.readthedocs.io/en/latest/overview.html)] — _Open-source, modular ROS 2 architecture for heterogeneous teams of surface and underwater vehicles._
+- **FEEL: Embodied Energetic Perception in Unstructured Flows via Expectation Mismatch** — Linhao Jin et al. (2026) [[arXiv](https://arxiv.org/abs/2612.10003)] — _Swimming robot senses flow disturbances by comparing measured motor torque with its learned nominal dynamics, estimating incremental mechanical power._
+- **SoRoLily: Coupling Strain-based Models with Unsteady Flow for Soft Robot Simulation** — Mohammed Tarnini et al. (2026) [[arXiv](https://arxiv.org/abs/2612.14937)] — _Two-way fluid–structure interaction framework for simulating underwater soft robots in 2D and 3D._
 
 ### Construction & Infrastructure / 建筑与基础设施
 
@@ -141,6 +146,9 @@
 - **Action from a Reference Image** — Yuhan Qi et al. (2026) [[arXiv](https://arxiv.org/abs/2612.03827)] — _Reference-image world-action model (RefWAM) for language-underspecified tasks such as excavation, with the JouleClaw dataset of five construction operations (38,232 trajectories)._
 - **A Scoping Review of State-of-the-Art Industrial Use Cases, Hardware Platforms, and Reproducibility of Quadruped Robots** — Panna Zsoldos et al. (2026) [[arXiv](https://arxiv.org/abs/2612.05736)] [[DOI](https://doi.org/10.1109/SISY71351.2026.11738471)] *(IEEE SISY 2026)* — _PRISMA-ScR review of 88 industrial quadruped studies; leading domains include energy, general industry, construction and AEC, and mining, with inspection and exploration as the main tasks._
 - **PowerVLA: A Progress-Guided and Execution-Aware Vision-Language-Action Framework for Power Distribution Operations** — Guowei Wang et al. (2026) [[arXiv](https://arxiv.org/abs/2612.09076)] — _Dexterous VLA for live power-distribution work on wheeled and bipedal humanoids; progress signals monitor execution and relabel trajectories for offline policy optimization._
+- **Visuo-Functional Semantic Anchors for Cross-Category Grasp Region Transfer between Construction Hand Tools** — Yifan Wang et al. (2026) [[arXiv](https://arxiv.org/abs/2612.12425)] — _Transfers grasp-region knowledge across construction hand tools using visuo-functional correspondences queried from a VLM._
+- **DebrisBench: Evaluating and Improving Robotic Grasping and Sorting of Construction and Demolition Waste** — Jiuyi Xu et al. (2026) [[arXiv](https://arxiv.org/abs/2612.16100)] — _Benchmark for robotic grasping and material sorting of construction and demolition debris heaps (simulation + real photos)._
+- **Modular Information Contracts for Robotic Construction Tasks** — Panagiotis Petropoulakis et al. (2026) [[arXiv](https://arxiv.org/abs/2612.16512)] [[Code](https://github.com/PetropoulakisPanagiotis/construction-robotics-task-contracts)] — _Task-centric modular information contracts linking construction information with heterogeneous robot capabilities (ISARC 2027 submission)._
 
 ### Disaster Prevention & Response / 灾害防治与应急
 
@@ -171,6 +179,9 @@
 - **Query-Composition Sensitivity of Open-Vocabulary Detectors in Under-Canopy Search and Rescue** — Deokyun Kim et al. (2026) [[arXiv](https://arxiv.org/abs/2611.40643)] [[Code](https://github.com/DeokyunKim/OVD-forest-search)] — _How text-query wording changes open-vocabulary detection of people and belongings for micro-aerial-vehicle under-canopy search and rescue, with the ForestBelongings benchmark._
 - **Posterior Structure-Guided Receding-Horizon Planning for Wildland Fire Monitoring** — Fangrui Guo et al. (2026) [[arXiv](https://arxiv.org/abs/2612.02856)] — _Receding-horizon motion planner for wildland-fire monitoring that uses posterior covariance structure instead of ensemble rollouts, evaluated in closed-loop wildfire simulations._
 - **DisasterWorld: A Benchmark for Survivor Search in Immediate Post-Disaster Response** — Krrish Jain et al. (2026) [[arXiv](https://arxiv.org/abs/2612.06219)] [[Project](https://disasterworld.github.io/)] — _Multi-robot survivor-search benchmark with 120 physics-settled urban and suburban scenes across hurricane, tornado, fire, and earthquake damage._
+- **FireNav: A Physics-Grounded Benchmark for Cooperative Multi-Agent Navigation in Dynamic Indoor Fire Environments** — Shengding Liu et al. (2026) [[arXiv](https://arxiv.org/abs/2612.12106)] — _Physics-grounded benchmark for cooperative multi-robot search-and-rescue navigation in dynamic indoor fires._
+- **SCOUTS: Multi-rescuee Escorting and Risk Clearance in Unknown Environments under Limited Communication** — Yanze Bao, Zhuoli Tian, Meng Guo (2026) [[arXiv](https://arxiv.org/abs/2612.16691)] — _Multi-robot escorting of rescuees through unknown hazardous spaces, jointly planning exploration, meetings, and risk clearance for disaster response._
+- **CogScheduler: Agentic LLM-in-the-Loop Multi-UAV Scheduling for Critical Infrastructure Protection in Wildfires** — Zhicong Sun, Jacqueline T. Y. Lo, Jinxing Hu (2026) [[arXiv](https://arxiv.org/abs/2612.16773)] *(IEEE T-ASE)* — _Closed-loop LLM-agent plus scheduler for multi-UAV protection of critical infrastructure at the wildland–urban interface._
 
 ### Environmental & Hydrological Monitoring / 环境与水文监测
 
@@ -189,6 +200,7 @@
 - **FERN: Fourier Evidential Regression Network for Robotic Information Gathering** — Sourav Raxit and Abdullah Al Redwan Newaz (2026) [[arXiv](https://arxiv.org/abs/2612.04879)] [[Project](https://fern-rig.github.io/)] — _Evidential uncertainty model for robotic information gathering; field tests guide an autonomous aerial vehicle collecting imagery over a coastal marshland._
 - **STAR: Sensing Transport Across Regions for Robotic Gas Source Localization** — Mengsheng Wang et al. (2026) [[arXiv](https://arxiv.org/abs/2612.05331)] — _Multi-robot gas-source localization from concentration and wind transport across region boundaries, with onboard CO2 experiments._
 - **Dynamic Ergodic Sampling for Reconstructing Pollutant Plumes in Unknown Marine Currents** — Farhad Ibrahimzade et al. (2026) [[arXiv](https://arxiv.org/abs/2612.07807)] — _An underwater robot measures local current and pollutant concentration; a dynamic ergodic controller reconstructs the plume now and 30 minutes ahead in unknown coastal currents._
+- **FleetClaw: An LLM-integrated coordination layer to increase operator situational awareness for heterogeneous robotic fleets with multimodal data sources** — Rabea Rogge et al. (2026) [[arXiv](https://arxiv.org/abs/2612.16809)] — _LLM coordination layer that helps operators combine multimodal data from heterogeneous ocean-observing robotic fleets._
 
 ## Datasets / 数据集
 
@@ -225,3 +237,4 @@
 - Refresh 2026-11-17: added 3 verified arXiv entries (water–land transition SLAM dataset M-CROSS, rescue-drone VLM triage RescueVLM, ASV in-situ harmful algal bloom / water-quality monitoring).
 - Refresh 2026-11-23: added 10 verified arXiv entries (underwater VLA NereidVLA, sonar SLAM BRINA, multi-AUV persistent monitoring, DVL-constrained AUV localization, differentiable hydrodynamics MPC, TRIDENT underwater perception, ASV simulator ASTRA, multi-ASV oil-spill monitoring, multi-robot SAR LiDAR registration, emergency-response UAV navigation).
 - Refresh 2026-12-08: added 5 verified arXiv entries (underwater pollutant-plume sampling, power-distribution VLA, underwater sim-to-real manipulation, underwater active search, omnidirectional underwater VI-SLAM).
+- Refresh 2026-12-11: added 12 verified entries (underwater sonar SLAM ROLLER, SURA marine robot architecture, swimming-robot flow sensing FEEL, soft underwater robot simulator SoRoLily, OceanSim, construction-tool grasping, debris-sorting benchmark DebrisBench, construction information contracts, indoor-fire benchmark FireNav, rescuee escorting SCOUTS, wildfire multi-UAV scheduling CogScheduler, ocean fleet LLM coordination FleetClaw).

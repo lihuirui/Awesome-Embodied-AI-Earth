@@ -1281,5 +1281,155 @@
       "perception"
     ],
     "code": ""
+  },
+  {
+    "id": "2503.01074",
+    "title": "OceanSim: A GPU-Accelerated Underwater Robot Perception Simulation Framework",
+    "year": "2025",
+    "authors": "Jingyu Song et al.",
+    "url": "https://arxiv.org/abs/2503.01074",
+    "tags": [
+      "underwater",
+      "sim"
+    ],
+    "code": "https://github.com/umfieldrobotics/OceanSim"
+  },
+  {
+    "id": "2612.10819",
+    "title": "ROLLER: Unlocking 3D SLAM for Underwater Robots with a Rotating Forward Looking Sonar",
+    "year": "2026",
+    "authors": "Simon Archieri et al.",
+    "url": "https://arxiv.org/abs/2612.10819",
+    "tags": [
+      "underwater",
+      "sonar",
+      "slam"
+    ],
+    "code": ""
+  },
+  {
+    "id": "2612.11216",
+    "title": "SURA: A Modular and Reconfigurable Architecture for Heterogeneous Surface and Underwater Robotic Systems",
+    "year": "2026",
+    "authors": "Salvador Lopez-Barajas et al.",
+    "url": "https://arxiv.org/abs/2612.11216",
+    "tags": [
+      "underwater",
+      "usv",
+      "marine"
+    ],
+    "code": ""
+  },
+  {
+    "id": "2612.10003",
+    "title": "FEEL: Embodied Energetic Perception in Unstructured Flows via Expectation Mismatch",
+    "year": "2026",
+    "authors": "Linhao Jin et al.",
+    "url": "https://arxiv.org/abs/2612.10003",
+    "tags": [
+      "underwater",
+      "perception"
+    ],
+    "code": ""
+  },
+  {
+    "id": "2612.14937",
+    "title": "SoRoLily: Coupling Strain-based Models with Unsteady Flow for Soft Robot Simulation",
+    "year": "2026",
+    "authors": "Mohammed Tarnini et al.",
+    "url": "https://arxiv.org/abs/2612.14937",
+    "tags": [
+      "underwater",
+      "sim"
+    ],
+    "code": ""
+  },
+  {
+    "id": "2612.12425",
+    "title": "Visuo-Functional Semantic Anchors for Cross-Category Grasp Region Transfer between Construction Hand Tools",
+    "year": "2026",
+    "authors": "Yifan Wang et al.",
+    "url": "https://arxiv.org/abs/2612.12425",
+    "tags": [
+      "construction",
+      "manipulation"
+    ],
+    "code": ""
+  },
+  {
+    "id": "2612.16100",
+    "title": "DebrisBench: Evaluating and Improving Robotic Grasping and Sorting of Construction and Demolition Waste",
+    "year": "2026",
+    "authors": "Jiuyi Xu et al.",
+    "url": "https://arxiv.org/abs/2612.16100",
+    "tags": [
+      "construction",
+      "benchmark"
+    ],
+    "code": ""
+  },
+  {
+    "id": "2612.16512",
+    "title": "Modular Information Contracts for Robotic Construction Tasks",
+    "year": "2026",
+    "authors": "Panagiotis Petropoulakis et al.",
+    "url": "https://arxiv.org/abs/2612.16512",
+    "tags": [
+      "construction"
+    ],
+    "code": "https://github.com/PetropoulakisPanagiotis/construction-robotics-task-contracts"
+  },
+  {
+    "id": "2612.12106",
+    "title": "FireNav: A Physics-Grounded Benchmark for Cooperative Multi-Agent Navigation in Dynamic Indoor Fire Environments",
+    "year": "2026",
+    "authors": "Shengding Liu et al.",
+    "url": "https://arxiv.org/abs/2612.12106",
+    "tags": [
+      "disaster",
+      "benchmark",
+      "multi-robot"
+    ],
+    "code": ""
+  },
+  {
+    "id": "2612.16691",
+    "title": "SCOUTS: Multi-rescuee Escorting and Risk Clearance in Unknown Environments under Limited Communication",
+    "year": "2026",
+    "authors": "Yanze Bao, Zhuoli Tian, Meng Guo",
+    "url": "https://arxiv.org/abs/2612.16691",
+    "tags": [
+      "disaster",
+      "search-and-rescue",
+      "multi-robot"
+    ],
+    "code": ""
+  },
+  {
+    "id": "2612.16773",
+    "title": "CogScheduler: Agentic LLM-in-the-Loop Multi-UAV Scheduling for Critical Infrastructure Protection in Wildfires",
+    "year": "2026",
+    "authors": "Zhicong Sun, Jacqueline T. Y. Lo, Jinxing Hu",
+    "url": "https://arxiv.org/abs/2612.16773",
+    "tags": [
+      "disaster",
+      "wildfire",
+      "uav",
+      "llm"
+    ],
+    "code": ""
+  },
+  {
+    "id": "2612.16809",
+    "title": "FleetClaw: An LLM-integrated coordination layer to increase operator situational awareness for heterogeneous robotic fleets with multimodal data sources",
+    "year": "2026",
+    "authors": "Rabea Rogge et al.",
+    "url": "https://arxiv.org/abs/2612.16809",
+    "tags": [
+      "environmental-monitoring",
+      "marine",
+      "llm"
+    ],
+    "code": ""
   }
 ]
