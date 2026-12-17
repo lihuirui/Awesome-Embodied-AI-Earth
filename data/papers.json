@@ -1501,5 +1501,74 @@
       "planning"
     ],
     "code": ""
+  },
+  {
+    "id": "2612.21759",
+    "title": "Real-Time Underwater Object Detection: A Rigorous Benchmark of Onboard vs. Offboard Deployment for Autonomous Robots",
+    "year": "2026",
+    "authors": "Rawda Alsamahi et al.",
+    "url": "https://arxiv.org/abs/2612.21759",
+    "tags": [
+      "underwater",
+      "perception",
+      "benchmark",
+      "deployment"
+    ],
+    "code": ""
+  },
+  {
+    "id": "2612.23990",
+    "title": "UW-Evolve: Failure-Driven Recursive Evolution for Underwater Perception and Control",
+    "year": "2026",
+    "authors": "Chenghao Liu et al.",
+    "url": "https://arxiv.org/abs/2612.23990",
+    "tags": [
+      "underwater",
+      "vlm",
+      "embodied",
+      "control"
+    ],
+    "code": ""
+  },
+  {
+    "id": "2612.24219",
+    "title": "Bilinear Koopman Model Predictive Contouring Control for Unmanned Surface Vessels",
+    "year": "2026",
+    "authors": "Marko Kozlov et al.",
+    "url": "https://arxiv.org/abs/2612.24219",
+    "tags": [
+      "usv",
+      "marine",
+      "control"
+    ],
+    "code": ""
+  },
+  {
+    "id": "2612.22718",
+    "title": "Risk-Aware Autonomous Inspection Planning for Offshore Wind Farms under Uncertain Wind-Dependent Energy Demand",
+    "year": "2026",
+    "authors": "Roya Khalili-Amirabadi and Khatere Ghorbani-Moghadam",
+    "url": "https://arxiv.org/abs/2612.22718",
+    "tags": [
+      "inspection",
+      "uav",
+      "offshore",
+      "infrastructure"
+    ],
+    "code": ""
+  },
+  {
+    "id": "2612.20830",
+    "title": "Quad-Explorer: A Voxel-Centric Autonomous 3D Exploration System for Quadrupedal Search and Rescue in Complex Environments",
+    "year": "2026",
+    "authors": "Zhe Chen et al.",
+    "url": "https://arxiv.org/abs/2612.20830",
+    "tags": [
+      "disaster",
+      "search-and-rescue",
+      "quadruped",
+      "exploration"
+    ],
+    "code": ""
   }
 ]

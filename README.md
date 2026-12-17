@@ -4,7 +4,7 @@
 
 > 收录具身智能（Embodied AI）代表性工作，并**着重**地球科学 / 水文相关应用：水下与海洋机器人、建筑与基础设施机器人、灾害防治与应急、环境与水文监测。
 
-**Last updated:** 2026-12-14 (Asia/Shanghai)
+**Last updated:** 2026-12-17 (Asia/Shanghai)
 
 **Rules:** only verified links (arXiv / GitHub / publisher). Do **not** invent titles, IDs, or stars. Seed list in [`data/papers.json`](data/papers.json).
 
@@ -127,6 +127,9 @@
 - **FEEL: Embodied Energetic Perception in Unstructured Flows via Expectation Mismatch** — Linhao Jin et al. (2026) [[arXiv](https://arxiv.org/abs/2612.10003)] — _Swimming robot senses flow disturbances by comparing measured motor torque with its learned nominal dynamics, estimating incremental mechanical power._
 - **SoRoLily: Coupling Strain-based Models with Unsteady Flow for Soft Robot Simulation** — Mohammed Tarnini et al. (2026) [[arXiv](https://arxiv.org/abs/2612.14937)] — _Two-way fluid–structure interaction framework for simulating underwater soft robots in 2D and 3D._
 - **Uncertainty-Guided Path Planning for Robust Underwater Localization** — Zibin Lin et al. (2026) [[arXiv](https://arxiv.org/abs/2612.18633)] — _MCTS local planner that steers underwater robots toward perceptually rich paths to keep visual localization reliable, tested in simulation and real-world settings._
+- **Real-Time Underwater Object Detection: A Rigorous Benchmark of Onboard vs. Offboard Deployment for Autonomous Robots** — Rawda Alsamahi et al. (2026) [[arXiv](https://arxiv.org/abs/2612.21759)] — _System-level benchmark comparing onboard and offboard YOLO11 inference for eight-class underwater object detection on a hardware-constrained bio-inspired robot._
+- **UW-Evolve: Failure-Driven Recursive Evolution for Underwater Perception and Control** — Chenghao Liu et al. (2026) [[arXiv](https://arxiv.org/abs/2612.23990)] — _Self-evolving harness of perception and control tools that adapts frozen foundation models to underwater image/video understanding and closed-loop control, e.g. boat following._
+- **Bilinear Koopman Model Predictive Contouring Control for Unmanned Surface Vessels** — Marko Kozlov et al. (2026) [[arXiv](https://arxiv.org/abs/2612.24219)] — _Bilinear Koopman model predictive contouring controller for high-speed path following of differential-thrust USVs, identified from simulated and measured vessel data._
 
 ### Construction & Infrastructure / 建筑与基础设施
 
@@ -151,6 +154,7 @@
 - **DebrisBench: Evaluating and Improving Robotic Grasping and Sorting of Construction and Demolition Waste** — Jiuyi Xu et al. (2026) [[arXiv](https://arxiv.org/abs/2612.16100)] — _Benchmark for robotic grasping and material sorting of construction and demolition debris heaps (simulation + real photos)._
 - **Modular Information Contracts for Robotic Construction Tasks** — Panagiotis Petropoulakis et al. (2026) [[arXiv](https://arxiv.org/abs/2612.16512)] [[Code](https://github.com/PetropoulakisPanagiotis/construction-robotics-task-contracts)] — _Task-centric modular information contracts linking construction information with heterogeneous robot capabilities (ISARC 2027 submission)._
 - **AGX Cave: A Physics-Based Learning Framework for Autonomous Heavy Machinery and Mobile Robots** — Karam Daaboul et al. (2026) [[arXiv](https://arxiv.org/abs/2612.15111)] [[Code](https://github.com/Algoryx/agxcave)] — _Open-source physics-based learning framework (AGX Dynamics) for articulated machines on deformable terrain, with excavation bucket-filling and truck-loading RL experiments._
+- **Risk-Aware Autonomous Inspection Planning for Offshore Wind Farms under Uncertain Wind-Dependent Energy Demand** — Roya Khalili-Amirabadi and Khatere Ghorbani-Moghadam (2026) [[arXiv](https://arxiv.org/abs/2612.22718)] — _Risk-aware route planning for a single autonomous UAV doing priority-weighted inspection of offshore wind turbines under uncertain wind-dependent energy demand._
 
 ### Disaster Prevention & Response / 灾害防治与应急
 
@@ -186,6 +190,7 @@
 - **CogScheduler: Agentic LLM-in-the-Loop Multi-UAV Scheduling for Critical Infrastructure Protection in Wildfires** — Zhicong Sun, Jacqueline T. Y. Lo, Jinxing Hu (2026) [[arXiv](https://arxiv.org/abs/2612.16773)] *(IEEE T-ASE)* — _Closed-loop LLM-agent plus scheduler for multi-UAV protection of critical infrastructure at the wildland–urban interface._
 - **Monocular Vision-Based Flood Depth Assessment for Autonomous Aerial Search and Rescue: A Unified Segmentation and Depth Estimation Framework** — Zarin Anjum Madhiha et al. (2026) [[arXiv](https://arxiv.org/abs/2612.18392)] — _Joint segmentation and monocular depth estimation so lightweight drones can judge flood depth and prioritize victims in aerial search and rescue._
 - **Resilient Planning of Heterogeneous Robot Teams Under Signal Temporal Logic Specifications** — Yibo Zhang et al. (2026) [[arXiv](https://arxiv.org/abs/2612.18953)] *(IEEE CDC 2026)* — _Hierarchical task and path planning that lets heterogeneous robot teams adapt to dynamic task arrivals in online emergency-response missions under STL constraints._
+- **Quad-Explorer: A Voxel-Centric Autonomous 3D Exploration System for Quadrupedal Search and Rescue in Complex Environments** — Zhe Chen et al. (2026) [[arXiv](https://arxiv.org/abs/2612.20830)] — _Terrain-aware voxel mapping and reachability-guided 3D exploration for quadruped robots in complex unknown environments, aimed at autonomous search and rescue._
 
 ### Environmental & Hydrological Monitoring / 环境与水文监测
 
