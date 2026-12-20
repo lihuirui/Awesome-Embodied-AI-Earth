@@ -1570,5 +1570,84 @@
       "exploration"
     ],
     "code": ""
+  },
+  {
+    "id": "2612.26023",
+    "title": "PGFDet: Native Polar-Domain Geometric Fusion for Underwater RGB-Sonar Object Detection",
+    "year": "2026",
+    "authors": "Yi Xu et al.",
+    "url": "https://arxiv.org/abs/2612.26023",
+    "tags": [
+      "underwater",
+      "perception",
+      "sonar"
+    ],
+    "code": "https://github.com/yxu9910/PGFDet"
+  },
+  {
+    "id": "2612.26667",
+    "title": "SpokeSLAM: GNSS-Denied SLAM using the Raw Polar Spokes of a Marine X-Band Radar",
+    "year": "2026",
+    "authors": "Jan Steckel",
+    "url": "https://arxiv.org/abs/2612.26667",
+    "tags": [
+      "marine",
+      "radar",
+      "slam"
+    ],
+    "code": "https://github.com/Cosys-Lab/SpokeSLAM"
+  },
+  {
+    "id": "2612.20509",
+    "title": "COLREGs-aware Event-triggered Planning for Collision Avoidance and Route Recovery of Maritime Autonomous Surface Ships",
+    "year": "2026",
+    "authors": "Miguel Pedro Silva",
+    "url": "https://arxiv.org/abs/2612.20509",
+    "tags": [
+      "marine",
+      "surface-ship",
+      "planning"
+    ],
+    "code": ""
+  },
+  {
+    "id": "2612.28444",
+    "title": "Autonomous Aerial Man-Overboard Search Operations",
+    "year": "2026",
+    "authors": "Dimosthenis Angelis and Evangelos Boukas",
+    "url": "https://arxiv.org/abs/2612.28444",
+    "tags": [
+      "disaster",
+      "search-and-rescue",
+      "uav",
+      "maritime"
+    ],
+    "code": ""
+  },
+  {
+    "id": "2612.24143",
+    "title": "Reliability-Map-Guided Cooperative UAV Control in Secondary-Disaster-Affected Environments",
+    "year": "2026",
+    "authors": "Ying Han et al.",
+    "url": "https://arxiv.org/abs/2612.24143",
+    "tags": [
+      "disaster",
+      "uav",
+      "multi-agent"
+    ],
+    "code": ""
+  },
+  {
+    "id": "2612.26173",
+    "title": "WheatCruiser: A Mobile Proximal Phenotyping Platform for Temporal Monitoring of Wheat Stripe Rust in Breeding Trials",
+    "year": "2026",
+    "authors": "Qingping Ling et al.",
+    "url": "https://arxiv.org/abs/2612.26173",
+    "tags": [
+      "environmental-monitoring",
+      "field-robot",
+      "agriculture"
+    ],
+    "code": ""
   }
 ]
