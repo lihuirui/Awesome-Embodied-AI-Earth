@@ -1649,5 +1649,126 @@
       "agriculture"
     ],
     "code": ""
+  },
+  {
+    "id": "2612.34292",
+    "title": "HistGeo-SLAM: Reliable Historical Geometry Fusion for Underwater Gaussian Splatting SLAM",
+    "year": "2026",
+    "authors": "Xuanwei An et al.",
+    "url": "https://arxiv.org/abs/2612.34292",
+    "tags": [
+      "underwater",
+      "slam",
+      "gaussian-splatting"
+    ],
+    "code": ""
+  },
+  {
+    "id": "2612.32275",
+    "title": "AquaStream: Feedforward Streaming 3D Reconstruction in Underwater Environments",
+    "year": "2026",
+    "authors": "Cunhao Zhu et al.",
+    "url": "https://arxiv.org/abs/2612.32275",
+    "tags": [
+      "underwater",
+      "3d-reconstruction",
+      "perception"
+    ],
+    "code": ""
+  },
+  {
+    "id": "2612.36147",
+    "title": "Hydrodynamics-Aware Sim-to-Real Direct-Thruster Control for Underwater Robots under Coupled Motion and Flow Disturbances",
+    "year": "2026",
+    "authors": "Jining Yang et al.",
+    "url": "https://arxiv.org/abs/2612.36147",
+    "tags": [
+      "underwater",
+      "control",
+      "sim-to-real"
+    ],
+    "code": ""
+  },
+  {
+    "id": "2612.28132",
+    "title": "SeaRaV: A Maritime Radar-Vision Benchmark and a Radar-Centric Fusion Framework for Vessel Detection",
+    "year": "2026",
+    "authors": "Kun Zuo et al.",
+    "url": "https://arxiv.org/abs/2612.28132",
+    "tags": [
+      "marine",
+      "benchmark",
+      "radar",
+      "detection"
+    ],
+    "code": "https://github.com/ziskazuo/SeaRaV"
+  },
+  {
+    "id": "2612.33888",
+    "title": "ConRobo-Nav: A Quadruped Robot Navigation System for Construction Sites via End-to-End Reinforcement Learning",
+    "year": "2026",
+    "authors": "Qi Yin, Meida Chen and Yangming Shi",
+    "url": "https://arxiv.org/abs/2612.33888",
+    "tags": [
+      "construction",
+      "quadruped",
+      "navigation"
+    ],
+    "code": ""
+  },
+  {
+    "id": "2612.32036",
+    "title": "Inspect-IL: Memory-Augmented Imitation Learning for Autonomous Infrastructure Inspection",
+    "year": "2026",
+    "authors": "Sunwoong Choi, Chen Tang and Sriram Narasimhan",
+    "url": "https://arxiv.org/abs/2612.32036",
+    "tags": [
+      "infrastructure",
+      "inspection",
+      "imitation-learning"
+    ],
+    "code": ""
+  },
+  {
+    "id": "2612.32479",
+    "title": "Sensor Pixels, Not Input Pixels: Planning Flight Altitudes for Thermal Person Detection from UAVs in Search and Rescue",
+    "year": "2026",
+    "authors": "Johannes Büttner and Bernd R. Pinzer",
+    "url": "https://arxiv.org/abs/2612.32479",
+    "tags": [
+      "disaster",
+      "search-and-rescue",
+      "uav",
+      "thermal"
+    ],
+    "code": ""
+  },
+  {
+    "id": "2612.33983",
+    "title": "Toward Autonomous Navigation for Agriculture Robots in Orchard Farming",
+    "year": "2026",
+    "authors": "Cong-Thanh Vu, Hsin-Chia Chen and Yen-Chen Liu",
+    "url": "https://arxiv.org/abs/2612.33983",
+    "tags": [
+      "environmental-monitoring",
+      "field-robot",
+      "agriculture",
+      "navigation"
+    ],
+    "code": ""
+  },
+  {
+    "id": "2612.35027",
+    "title": "AgriVFMBench: Are Vision Foundation Models Ready for Agricultural Robots in the Field?",
+    "year": "2026",
+    "authors": "Vasileios Tzouras, Paraskevas Pegios and Lazaros Nalpantidis",
+    "url": "https://arxiv.org/abs/2612.35027",
+    "tags": [
+      "environmental-monitoring",
+      "agriculture",
+      "benchmark",
+      "perception"
+    ],
+    "code": ""
   }
 ]

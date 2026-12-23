@@ -4,7 +4,7 @@
 
 > 收录具身智能（Embodied AI）代表性工作，并**着重**地球科学 / 水文相关应用：水下与海洋机器人、建筑与基础设施机器人、灾害防治与应急、环境与水文监测。
 
-**Last updated:** 2026-12-20 (Asia/Shanghai)
+**Last updated:** 2026-12-23 (Asia/Shanghai)
 
 **Rules:** only verified links (arXiv / GitHub / publisher). Do **not** invent titles, IDs, or stars. Seed list in [`data/papers.json`](data/papers.json).
 
@@ -133,6 +133,10 @@
 - **PGFDet: Native Polar-Domain Geometric Fusion for Underwater RGB-Sonar Object Detection** — Yi Xu et al. (2026) [[arXiv](https://arxiv.org/abs/2612.26023)] [[Code](https://github.com/yxu9910/PGFDet)] — _Underwater object detector that fuses RGB camera and forward-looking sonar features directly in the sonar's native polar geometry, with released code and dataset._
 - **SpokeSLAM: GNSS-Denied SLAM using the Raw Polar Spokes of a Marine X-Band Radar** — Jan Steckel (2026) [[arXiv](https://arxiv.org/abs/2612.26667)] [[Code](https://github.com/Cosys-Lab/SpokeSLAM)] — _GNSS-denied SLAM on the raw polar spokes of marine X-band radar with a fixed-lag factor-graph smoother, for navigation in fog, rain, or at night._
 - **COLREGs-aware Event-triggered Planning for Collision Avoidance and Route Recovery of Maritime Autonomous Surface Ships** — Miguel Pedro Silva (2026) [[arXiv](https://arxiv.org/abs/2612.20509)] — _CREST: COLREGs-aware, risk-based event-triggered trajectory planning for collision avoidance and route recovery of autonomous surface ships, tested in nonlinear MMG tanker simulations._
+- **HistGeo-SLAM: Reliable Historical Geometry Fusion for Underwater Gaussian Splatting SLAM** — Xuanwei An et al. (2026) [[arXiv](https://arxiv.org/abs/2612.34292)] — _Monocular underwater Gaussian splatting SLAM that decouples pose tracking from historical geometry fusion, admitting multi-view depth only when confidence and cross-model checks pass._
+- **AquaStream: Feedforward Streaming 3D Reconstruction in Underwater Environments** — Cunhao Zhu et al. (2026) [[arXiv](https://arxiv.org/abs/2612.32275)] — _Feedforward streaming 3D reconstruction for underwater robots that restores turbidity-degraded features and handles unreliable scale and spurious open-water points._
+- **Hydrodynamics-Aware Sim-to-Real Direct-Thruster Control for Underwater Robots under Coupled Motion and Flow Disturbances** — Jining Yang et al. (2026) [[arXiv](https://arxiv.org/abs/2612.36147)] — _Sim-to-real direct-thruster policy for 6-DoF underwater trajectory tracking, trained with a CFD-informed relative-flow model and evaluated on a physical eight-thruster vehicle._
+- **SeaRaV: A Maritime Radar-Vision Benchmark and a Radar-Centric Fusion Framework for Vessel Detection** — Kun Zuo et al. (2026) [[arXiv](https://arxiv.org/abs/2612.28132)] [[Code](https://github.com/ziskazuo/SeaRaV)] — _Maritime radar-vision benchmark with object-level radar-vision correspondences and a geometry-guided radar-centric fusion framework for vessel detection._
 
 ### Construction & Infrastructure / 建筑与基础设施
 
@@ -158,6 +162,8 @@
 - **Modular Information Contracts for Robotic Construction Tasks** — Panagiotis Petropoulakis et al. (2026) [[arXiv](https://arxiv.org/abs/2612.16512)] [[Code](https://github.com/PetropoulakisPanagiotis/construction-robotics-task-contracts)] — _Task-centric modular information contracts linking construction information with heterogeneous robot capabilities (ISARC 2027 submission)._
 - **AGX Cave: A Physics-Based Learning Framework for Autonomous Heavy Machinery and Mobile Robots** — Karam Daaboul et al. (2026) [[arXiv](https://arxiv.org/abs/2612.15111)] [[Code](https://github.com/Algoryx/agxcave)] — _Open-source physics-based learning framework (AGX Dynamics) for articulated machines on deformable terrain, with excavation bucket-filling and truck-loading RL experiments._
 - **Risk-Aware Autonomous Inspection Planning for Offshore Wind Farms under Uncertain Wind-Dependent Energy Demand** — Roya Khalili-Amirabadi and Khatere Ghorbani-Moghadam (2026) [[arXiv](https://arxiv.org/abs/2612.22718)] — _Risk-aware route planning for a single autonomous UAV doing priority-weighted inspection of offshore wind turbines under uncertain wind-dependent energy demand._
+- **ConRobo-Nav: A Quadruped Robot Navigation System for Construction Sites via End-to-End Reinforcement Learning** — Qi Yin, Meida Chen and Yangming Shi (2026) [[arXiv](https://arxiv.org/abs/2612.33888)] *(ISARC 2026)* — _Perception-to-command end-to-end navigation for quadruped robots on construction sites, trained in two RL stages: rough-terrain locomotion, then navigation._
+- **Inspect-IL: Memory-Augmented Imitation Learning for Autonomous Infrastructure Inspection** — Sunwoong Choi, Chen Tang and Sriram Narasimhan (2026) [[arXiv](https://arxiv.org/abs/2612.32036)] — _Multimodal imitation learning from expert teleoperation that targets load-bearing members for defect inspection, using SLAM-based spatial memory and inspection-progress memory._
 
 ### Disaster Prevention & Response / 灾害防治与应急
 
@@ -196,6 +202,7 @@
 - **Quad-Explorer: A Voxel-Centric Autonomous 3D Exploration System for Quadrupedal Search and Rescue in Complex Environments** — Zhe Chen et al. (2026) [[arXiv](https://arxiv.org/abs/2612.20830)] — _Terrain-aware voxel mapping and reachability-guided 3D exploration for quadruped robots in complex unknown environments, aimed at autonomous search and rescue._
 - **Autonomous Aerial Man-Overboard Search Operations** — Dimosthenis Angelis and Evangelos Boukas (2026) [[arXiv](https://arxiv.org/abs/2612.28444)] — _Autonomous UAV search for persons in the water combining drift prediction, probabilistic search planning, and onboard visual detection and validation; validated in six maritime field experiments with a public RGB/NIR/thermal dataset._
 - **Reliability-Map-Guided Cooperative UAV Control in Secondary-Disaster-Affected Environments** — Ying Han et al. (2026) [[arXiv](https://arxiv.org/abs/2612.24143)] — _Decentralized multi-UAV control (UA-MAPPO) that jointly learns link-reliability maps and restores connectivity in secondary-disaster environments._
+- **Sensor Pixels, Not Input Pixels: Planning Flight Altitudes for Thermal Person Detection from UAVs in Search and Rescue** — Johannes Büttner and Bernd R. Pinzer (2026) [[arXiv](https://arxiv.org/abs/2612.32479)] — _Separates the sensor pixel requirement of thermal person detectors from scene and optics to guide flight-altitude planning for UAV search and rescue._
 
 ### Environmental & Hydrological Monitoring / 环境与水文监测
 
@@ -217,6 +224,8 @@
 - **FleetClaw: An LLM-integrated coordination layer to increase operator situational awareness for heterogeneous robotic fleets with multimodal data sources** — Rabea Rogge et al. (2026) [[arXiv](https://arxiv.org/abs/2612.16809)] — _LLM coordination layer that helps operators combine multimodal data from heterogeneous ocean-observing robotic fleets._
 - **AoII-Based Persistent Monitoring for Unmanned Surface Vehicles in Spatiotemporal Fields** — Razan Andigani et al. (2026) [[arXiv](https://arxiv.org/abs/2612.08053)] *(SSRR 2026)* — _Age-of-Incorrect-Information planner for USV persistent monitoring (port surveillance, environmental monitoring, search and rescue), with weather-aware perception, evaluated in the VRX simulator._
 - **WheatCruiser: A Mobile Proximal Phenotyping Platform for Temporal Monitoring of Wheat Stripe Rust in Breeding Trials** — Qingping Ling et al. (2026) [[arXiv](https://arxiv.org/abs/2612.26173)] — _Autonomous high-clearance field robot with RTK navigation that repeatedly scans breeding plots with night-time hyperspectral imaging to monitor wheat stripe rust._
+- **Toward Autonomous Navigation for Agriculture Robots in Orchard Farming** — Cong-Thanh Vu, Hsin-Chia Chen and Yen-Chen Liu (2026) [[arXiv](https://arxiv.org/abs/2612.33983)] *(IEEE RASSE 2024)* — _Orchard navigation robot for pesticide spraying using stereo crop detection and fused RTK-GNSS, visual odometry, and IMU localization._
+- **AgriVFMBench: Are Vision Foundation Models Ready for Agricultural Robots in the Field?** — Vasileios Tzouras, Paraskevas Pegios and Lazaros Nalpantidis (2026) [[arXiv](https://arxiv.org/abs/2612.35027)] — _Open benchmark of vision foundation models on five in-field agricultural perception tasks, including onboard embedded deployment constraints for agricultural robots._
 
 ## Datasets / 数据集
 
@@ -256,3 +265,4 @@
 - Refresh 2026-12-11: added 12 verified entries (underwater sonar SLAM ROLLER, SURA marine robot architecture, swimming-robot flow sensing FEEL, soft underwater robot simulator SoRoLily, OceanSim, construction-tool grasping, debris-sorting benchmark DebrisBench, construction information contracts, indoor-fire benchmark FireNav, rescuee escorting SCOUTS, wildfire multi-UAV scheduling CogScheduler, ocean fleet LLM coordination FleetClaw).
 - Refresh 2026-12-14: added 5 verified arXiv entries (underwater localization-aware planning, physics-based heavy-machinery/excavation learning AGX Cave, flood-depth aerial SAR, emergency-response heterogeneous robot-team planning, USV persistent monitoring with AoII).
 - Refresh 2026-12-20: added 6 verified arXiv entries (underwater RGB-sonar detection PGFDet, marine radar SLAM SpokeSLAM, COLREGs-aware autonomous surface ship planning CREST, aerial man-overboard search, secondary-disaster cooperative UAV control, field phenotyping robot WheatCruiser).
+- Refresh 2026-12-23: added 9 verified arXiv entries (underwater Gaussian SLAM HistGeo-SLAM, underwater streaming reconstruction AquaStream, hydrodynamics-aware underwater sim-to-real thruster control, maritime radar-vision vessel detection SeaRaV, construction-site quadruped navigation ConRobo-Nav, infrastructure inspection imitation learning Inspect-IL, thermal UAV search-and-rescue altitude planning, orchard agriculture robot navigation, agricultural robot perception benchmark AgriVFMBench).
