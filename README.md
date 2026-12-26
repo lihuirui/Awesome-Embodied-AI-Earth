@@ -4,7 +4,7 @@
 
 > 收录具身智能（Embodied AI）代表性工作，并**着重**地球科学 / 水文相关应用：水下与海洋机器人、建筑与基础设施机器人、灾害防治与应急、环境与水文监测。
 
-**Last updated:** 2026-12-23 (Asia/Shanghai)
+**Last updated:** 2026-12-26 (Asia/Shanghai)
 
 **Rules:** only verified links (arXiv / GitHub / publisher). Do **not** invent titles, IDs, or stars. Seed list in [`data/papers.json`](data/papers.json).
 
@@ -137,6 +137,8 @@
 - **AquaStream: Feedforward Streaming 3D Reconstruction in Underwater Environments** — Cunhao Zhu et al. (2026) [[arXiv](https://arxiv.org/abs/2612.32275)] — _Feedforward streaming 3D reconstruction for underwater robots that restores turbidity-degraded features and handles unreliable scale and spurious open-water points._
 - **Hydrodynamics-Aware Sim-to-Real Direct-Thruster Control for Underwater Robots under Coupled Motion and Flow Disturbances** — Jining Yang et al. (2026) [[arXiv](https://arxiv.org/abs/2612.36147)] — _Sim-to-real direct-thruster policy for 6-DoF underwater trajectory tracking, trained with a CFD-informed relative-flow model and evaluated on a physical eight-thruster vehicle._
 - **SeaRaV: A Maritime Radar-Vision Benchmark and a Radar-Centric Fusion Framework for Vessel Detection** — Kun Zuo et al. (2026) [[arXiv](https://arxiv.org/abs/2612.28132)] [[Code](https://github.com/ziskazuo/SeaRaV)] — _Maritime radar-vision benchmark with object-level radar-vision correspondences and a geometry-guided radar-centric fusion framework for vessel detection._
+- **Outlier Rejection for 3D Imaging Sonar via Isotonic Regression** — Jiayi Su et al. (2026) [[arXiv](https://arxiv.org/abs/2612.38246)] *(IEEE RA-L)* — _Single-view outlier rejection for 3D imaging sonar in underwater environments, using monocular depth order and isotonic regression instead of multiview odometry._
+- **SAIL-JEPA: Bounded Latent Cost Augmentation for Nonlinear Predictive Control of Autonomous Sailboats under Plant Mismatch** — Cosimo Distante (2026) [[arXiv](https://arxiv.org/abs/2612.39384)] — _Joint-embedding forecasts of autonomous-sailboat motion augment nonlinear predictive control, with bounded coefficients so learned costs cannot freely reverse physical sailing preferences._
 
 ### Construction & Infrastructure / 建筑与基础设施
 
@@ -226,6 +228,10 @@
 - **WheatCruiser: A Mobile Proximal Phenotyping Platform for Temporal Monitoring of Wheat Stripe Rust in Breeding Trials** — Qingping Ling et al. (2026) [[arXiv](https://arxiv.org/abs/2612.26173)] — _Autonomous high-clearance field robot with RTK navigation that repeatedly scans breeding plots with night-time hyperspectral imaging to monitor wheat stripe rust._
 - **Toward Autonomous Navigation for Agriculture Robots in Orchard Farming** — Cong-Thanh Vu, Hsin-Chia Chen and Yen-Chen Liu (2026) [[arXiv](https://arxiv.org/abs/2612.33983)] *(IEEE RASSE 2024)* — _Orchard navigation robot for pesticide spraying using stereo crop detection and fused RTK-GNSS, visual odometry, and IMU localization._
 - **AgriVFMBench: Are Vision Foundation Models Ready for Agricultural Robots in the Field?** — Vasileios Tzouras, Paraskevas Pegios and Lazaros Nalpantidis (2026) [[arXiv](https://arxiv.org/abs/2612.35027)] — _Open benchmark of vision foundation models on five in-field agricultural perception tasks, including onboard embedded deployment constraints for agricultural robots._
+- **Development and Field Evaluation of a Single-Antenna RTK-GNSS Navigation System for an Over-the-Row UGV in Cotton Fields** — Asifur Rahman et al. (2026) [[arXiv](https://arxiv.org/abs/2612.35759)] — _Field-evaluated single-antenna RTK-GNSS navigation for an over-the-row unmanned ground vehicle in cotton fields, aimed at later robotic retrieval of plastic contamination._
+- **Design, Development, and Preliminary Validation of a Novel 9-DOF Hybrid Manipulator for High-Throughput Agricultural Operations** — Md Masiat Roushan Masrafee et al. (2026) [[arXiv](https://arxiv.org/abs/2612.36126)] — _Hybrid agricultural manipulator with a shared Cartesian gantry and two compact mini-arms, using stereo vision and target detection to reach neighboring crop targets concurrently._
+- **Towards End-to-End Aerial Robotic Litter Collection** — Dylan Seychell et al. (2026) [[arXiv](https://arxiv.org/abs/2612.38032)] *(ERF 2027 poster)* — _Two-stream aerial architecture linking UAV litter detection and geolocation, resource-aware planning, and robotic retrieval, grounded in UAV records from Malta and Gozo._
+- **A two-finger harvesting end-effector with belt-driven active surfaces for in-hand reorientation and continuous transfer of fruit: design analysis and laboratory proof of concept** — Ashan M. Kariyapperuma et al. (2026) [[arXiv](https://arxiv.org/abs/2612.41306)] — _Belt-driven two-finger harvesting end-effector that grips, reorients, and continuously transfers fruit, evaluated on apples and tomatoes and in a camera-localized canopy test._
 
 ## Datasets / 数据集
 
@@ -266,3 +272,4 @@
 - Refresh 2026-12-14: added 5 verified arXiv entries (underwater localization-aware planning, physics-based heavy-machinery/excavation learning AGX Cave, flood-depth aerial SAR, emergency-response heterogeneous robot-team planning, USV persistent monitoring with AoII).
 - Refresh 2026-12-20: added 6 verified arXiv entries (underwater RGB-sonar detection PGFDet, marine radar SLAM SpokeSLAM, COLREGs-aware autonomous surface ship planning CREST, aerial man-overboard search, secondary-disaster cooperative UAV control, field phenotyping robot WheatCruiser).
 - Refresh 2026-12-23: added 9 verified arXiv entries (underwater Gaussian SLAM HistGeo-SLAM, underwater streaming reconstruction AquaStream, hydrodynamics-aware underwater sim-to-real thruster control, maritime radar-vision vessel detection SeaRaV, construction-site quadruped navigation ConRobo-Nav, infrastructure inspection imitation learning Inspect-IL, thermal UAV search-and-rescue altitude planning, orchard agriculture robot navigation, agricultural robot perception benchmark AgriVFMBench).
+- Refresh 2026-12-26: added 6 verified arXiv entries (underwater 3D imaging-sonar outlier rejection, autonomous sailboat predictive control SAIL-JEPA, cotton-field over-the-row UGV navigation, agricultural dual mini-arm manipulator, aerial robotic litter collection, fruit-harvesting belt end-effector).
