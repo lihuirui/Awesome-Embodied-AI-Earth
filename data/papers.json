@@ -1849,5 +1849,18 @@
       "harvesting"
     ],
     "code": ""
+  },
+  {
+    "id": "2612.42551",
+    "title": "Masonry Dojo: Evaluating General-Purpose Large Language Models as Robot Policies for Precision Tasks in Construction",
+    "year": "2026",
+    "authors": "Kichang Choi and Hongjo Kim",
+    "url": "https://arxiv.org/abs/2612.42551",
+    "tags": [
+      "construction",
+      "masonry",
+      "llm"
+    ],
+    "code": ""
   }
 ]

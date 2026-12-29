@@ -4,7 +4,7 @@
 
 > 收录具身智能（Embodied AI）代表性工作，并**着重**地球科学 / 水文相关应用：水下与海洋机器人、建筑与基础设施机器人、灾害防治与应急、环境与水文监测。
 
-**Last updated:** 2026-12-26 (Asia/Shanghai)
+**Last updated:** 2026-12-29 (Asia/Shanghai)
 
 **Rules:** only verified links (arXiv / GitHub / publisher). Do **not** invent titles, IDs, or stars. Seed list in [`data/papers.json`](data/papers.json).
 
@@ -166,6 +166,7 @@
 - **Risk-Aware Autonomous Inspection Planning for Offshore Wind Farms under Uncertain Wind-Dependent Energy Demand** — Roya Khalili-Amirabadi and Khatere Ghorbani-Moghadam (2026) [[arXiv](https://arxiv.org/abs/2612.22718)] — _Risk-aware route planning for a single autonomous UAV doing priority-weighted inspection of offshore wind turbines under uncertain wind-dependent energy demand._
 - **ConRobo-Nav: A Quadruped Robot Navigation System for Construction Sites via End-to-End Reinforcement Learning** — Qi Yin, Meida Chen and Yangming Shi (2026) [[arXiv](https://arxiv.org/abs/2612.33888)] *(ISARC 2026)* — _Perception-to-command end-to-end navigation for quadruped robots on construction sites, trained in two RL stages: rough-terrain locomotion, then navigation._
 - **Inspect-IL: Memory-Augmented Imitation Learning for Autonomous Infrastructure Inspection** — Sunwoong Choi, Chen Tang and Sriram Narasimhan (2026) [[arXiv](https://arxiv.org/abs/2612.32036)] — _Multimodal imitation learning from expert teleoperation that targets load-bearing members for defect inspection, using SLAM-based spatial memory and inspection-progress memory._
+- **Masonry Dojo: Evaluating General-Purpose Large Language Models as Robot Policies for Precision Tasks in Construction** — Kichang Choi and Hongjo Kim (2026) [[arXiv](https://arxiv.org/abs/2612.42551)] — _Simulated masonry benchmark of laying the first brick course along chalk lines, testing whether general-purpose LLMs can reach millimeter-scale placement precision without task-specific demonstrations._
 
 ### Disaster Prevention & Response / 灾害防治与应急
 
@@ -273,3 +274,4 @@
 - Refresh 2026-12-20: added 6 verified arXiv entries (underwater RGB-sonar detection PGFDet, marine radar SLAM SpokeSLAM, COLREGs-aware autonomous surface ship planning CREST, aerial man-overboard search, secondary-disaster cooperative UAV control, field phenotyping robot WheatCruiser).
 - Refresh 2026-12-23: added 9 verified arXiv entries (underwater Gaussian SLAM HistGeo-SLAM, underwater streaming reconstruction AquaStream, hydrodynamics-aware underwater sim-to-real thruster control, maritime radar-vision vessel detection SeaRaV, construction-site quadruped navigation ConRobo-Nav, infrastructure inspection imitation learning Inspect-IL, thermal UAV search-and-rescue altitude planning, orchard agriculture robot navigation, agricultural robot perception benchmark AgriVFMBench).
 - Refresh 2026-12-26: added 6 verified arXiv entries (underwater 3D imaging-sonar outlier rejection, autonomous sailboat predictive control SAIL-JEPA, cotton-field over-the-row UGV navigation, agricultural dual mini-arm manipulator, aerial robotic litter collection, fruit-harvesting belt end-effector).
+- Refresh 2026-12-29: added 1 verified arXiv entry (construction masonry benchmark Masonry Dojo). Underwater & marine, disaster prevention & response, and environmental & hydrological monitoring had no suitable new robot papers in this window.
